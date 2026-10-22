@@ -9,18 +9,18 @@ import meeting06 from "../assets/Meetings/softnova-meeting-06.webp";
 import meeting07 from "../assets/Meetings/softnova-meeting-07.webp";
 import meeting08 from "../assets/Meetings/softnova-meeting-08.webp";
 import meeting09 from "../assets/Meetings/softnova-meeting-09.webp";
-import meeting10 from "../assets/Meetings/softnova-meeting-10.webp";
+// import meeting10 from "../assets/Meetings/softnova-meeting-10.webp";
 
-import htmlClass1 from "../assets/HTML Classes/HTML CLass-1 .jpg";
-import htmlClass2 from "../assets/HTML Classes/HTML CLass-2 .jpg";
-import htmlClass3 from "../assets/HTML Classes/HTML CLass-3 .jpg";
-import htmlClass4 from "../assets/HTML Classes/HTML CLass-4.jpg";
-import htmlClass5 from "../assets/HTML Classes/HTML CLass-5.jpg";
-import htmlClass6 from "../assets/HTML Classes/HTML CLass-6.jpg";
-import htmlClass7 from "../assets/HTML Classes/HTML CLass-7.jpg.jpeg";
-import htmlClass8 from "../assets/HTML Classes/HTML CLass-8.jpg";
-import htmlClass9 from "../assets/HTML Classes/HTML CLass-9.jpg.jpeg";
-import htmlClass12 from "../assets/HTML Classes/HTML CLass-12.jpg";
+// import htmlClass1 from "../assets/HTML Classes/HTML CLass-1.webp";
+// import htmlClass2 from "../assets/HTML Classes/HTML CLass-2.webp";
+import htmlClass3 from "../assets/HTML Classes/HTML CLass-3.webp";
+import htmlClass4 from "../assets/HTML Classes/HTML CLass-4.webp";
+import htmlClass5 from "../assets/HTML Classes/HTML CLass-5.webp";
+import htmlClass6 from "../assets/HTML Classes/HTML CLass-6.webp";
+import htmlClass7 from "../assets/HTML Classes/HTML CLass-7.webp";
+import htmlClass8 from "../assets/HTML Classes/HTML CLass-8.webp";
+// import htmlClass9 from "../assets/HTML Classes/HTML CLass-9.webp";
+// import htmlClass12 from "../assets/HTML Classes/HTML CLass-12.webp";
 
 import Family from "../assets/Family/Family.webp";
 
@@ -33,23 +33,23 @@ const meetingImages = [
   { id: 6, src: meeting07, alt: "SoftNova Academy meeting 6" },
   { id: 7, src: meeting08, alt: "SoftNova Academy meeting 7" },
   { id: 8, src: meeting09, alt: "SoftNova Academy meeting 8" },
-  { id: 9, src: meeting10, alt: "SoftNova Academy meeting 9" },
+  // { id: 9, src: meeting10, alt: "SoftNova Academy meeting 9" },
 ];
 const familyimages = [
   { id: 1, src: Family, alt: "SoftNova Academy Family 1" },
 ];
 
 const htmlClassImages = [
-  { id: 1, src: htmlClass1, alt: "SoftNova Academy HTML Class 1" },
-  { id: 2, src: htmlClass2, alt: "SoftNova Academy HTML Class 2" },
+  // { id: 1, src: htmlClass1, alt: "SoftNova Academy HTML Class 1" },
+  // { id: 2, src: htmlClass2, alt: "SoftNova Academy HTML Class 2" },
   { id: 3, src: htmlClass3, alt: "SoftNova Academy HTML Class 3" },
   { id: 4, src: htmlClass4, alt: "SoftNova Academy HTML Class 4" },
   { id: 5, src: htmlClass5, alt: "SoftNova Academy HTML Class 5" },
   { id: 6, src: htmlClass6, alt: "SoftNova Academy HTML Class 6" },
   { id: 7, src: htmlClass7, alt: "SoftNova Academy HTML Class 7" },
   { id: 8, src: htmlClass8, alt: "SoftNova Academy HTML Class 8" },
-  { id: 9, src: htmlClass9, alt: "SoftNova Academy HTML Class 9" },
-  { id: 10, src: htmlClass12, alt: "SoftNova Academy HTML Class 10" },
+  // { id: 9, src: htmlClass9, alt: "SoftNova Academy HTML Class 9" },
+  // { id: 10, src: htmlClass12, alt: "SoftNova Academy HTML Class 10" },
 ];
 
 function Gallery() {
@@ -104,17 +104,17 @@ function Gallery() {
           </h1>
 
           <p
-            className="mx-auto mt-6 max-w-4xl text-xl font-semibold leading-snug tracking-tight text-white sm:text-2xl md:text-3xl lg:text-4xl"
+            className="mx-auto mt-6 max-w-4xl text-xl font-semibold leading-snug tracking-tight text-white sm:text-2xl md:text-3xl lg:text-5xl"
             data-aos="fade-up"
             data-aos-delay="100"
             data-aos-duration="600"
           >
-            Our online HTML classes will be start {" "}
-            <span className="font-bold text-red-500 text-5xl">very soon </span>
+            Our online HTML classes {" "}
+            {/* <span className="font-bold text-red-500 text-5xl">very soon </span> */}
           </p>
 
           {/* HTML Classes images */}
-          <div className="mt-10 grid grid-cols-1 gap-5 text-left sm:mt-12 sm:gap-6 md:grid-cols-2">
+          <div className="mt-10 grid grid-cols-1 gap-5 text-left sm:mt-12 sm:gap-6 md:grid-cols-6">
             {htmlClassImages.map((image, index) => (
               <button
                 key={image.id}
@@ -162,7 +162,7 @@ function Gallery() {
               data-aos-delay="100"
               data-aos-duration="600"
             >
-              Highlights from SoftNova Academy meetings and team gatherings.
+              {/* Highlights from SoftNova Academy meetings and team gatherings. */}
             </p>
           </div>
 
@@ -213,7 +213,7 @@ function Gallery() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-2">
+          <div className="grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-4">
             {meetingImages.map((image, index) => (
               <button
                 key={image.id}
