@@ -9,19 +9,24 @@ import meeting06 from "../assets/Meetings/softnova-meeting-06.webp";
 import meeting07 from "../assets/Meetings/softnova-meeting-07.webp";
 import meeting08 from "../assets/Meetings/softnova-meeting-08.webp";
 import meeting09 from "../assets/Meetings/softnova-meeting-09.webp";
-// import meeting10 from "../assets/Meetings/softnova-meeting-10.webp";
 
-// import htmlClass1 from "../assets/HTML Classes/HTML CLass-1.webp";
-// import htmlClass2 from "../assets/HTML Classes/HTML CLass-2.webp";
+//HTML Classes
 import htmlClass3 from "../assets/HTML Classes/HTML CLass-3.webp";
 import htmlClass4 from "../assets/HTML Classes/HTML CLass-4.webp";
 import htmlClass5 from "../assets/HTML Classes/HTML CLass-5.webp";
 import htmlClass6 from "../assets/HTML Classes/HTML CLass-6.webp";
 import htmlClass7 from "../assets/HTML Classes/HTML CLass-7.webp";
 import htmlClass8 from "../assets/HTML Classes/HTML CLass-8.webp";
-// import htmlClass9 from "../assets/HTML Classes/HTML CLass-9.webp";
-// import htmlClass12 from "../assets/HTML Classes/HTML CLass-12.webp";
 
+//Python Classes
+import pythonClass1 from "../assets/Python Classes/py 1.webp";
+import pythonClass2 from "../assets/Python Classes/py 2.webp"; 
+import pythonClass3 from "../assets/Python Classes/py 3.webp";
+import pythonClass4 from "../assets/Python Classes/py 4.webp";  
+import pythonClass5 from "../assets/Python Classes/py 5.webp";  
+import pythonClass6 from "../assets/Python Classes/py 6.webp";
+
+//Family pictures
 import Family from "../assets/Family/Family.webp";
 
 const meetingImages = [
@@ -50,6 +55,15 @@ const htmlClassImages = [
   { id: 8, src: htmlClass8, alt: "SoftNova Academy HTML Class 8" },
   // { id: 9, src: htmlClass9, alt: "SoftNova Academy HTML Class 9" },
   // { id: 10, src: htmlClass12, alt: "SoftNova Academy HTML Class 10" },
+];
+
+const PythonClassImages = [
+  { id: 1, src: pythonClass1, alt: "SoftNova Academy Python Class 1" },
+  { id: 2, src: pythonClass2, alt: "SoftNova Academy Python Class 2" },
+  { id: 3, src: pythonClass3, alt: "SoftNova Academy Python Class 3" },
+  { id: 4, src: pythonClass4, alt: "SoftNova Academy Python Class 4" },
+  { id: 5, src: pythonClass5, alt: "SoftNova Academy Python Class 5" },
+  { id: 6, src: pythonClass6, alt: "SoftNova Academy Python Class 6" },
 ];
 
 function Gallery() {
@@ -100,7 +114,7 @@ function Gallery() {
             data-aos="fade-down"
             data-aos-duration="600"
           >
-            Our <span className="text-red-500">Online Classes</span>
+            Our <span className="text-red-600">Online Web Development Classes</span>
           </h1>
 
           <p
@@ -109,8 +123,7 @@ function Gallery() {
             data-aos-delay="100"
             data-aos-duration="600"
           >
-            Our online HTML classes {" "}
-            {/* <span className="font-bold text-red-500 text-5xl">very soon </span> */}
+      
           </p>
 
           {/* HTML Classes images */}
@@ -139,7 +152,48 @@ function Gallery() {
               </button>
             ))}
           </div>
+           
         </section>
+
+
+        {/* Our Online Python Classes */}
+       <section className="mb-16 text-center sm:mb-20" data-aos="zoom-in" data-aos-duration="700">
+        <h1
+            className="mb-4 text-3xl font-bold text-white sm:text-4xl md:text-5xl"
+            data-aos="fade-down"
+            data-aos-duration="600"
+          >
+            Our <span className="text-red-600">Online Python & AI Development Classes</span>
+          </h1>
+          {/* Python Classes images */}
+          <div className="mt-10 grid grid-cols-1 gap-5 text-left sm:mt-12 sm:gap-6 md:grid-cols-6">
+            {PythonClassImages.map((image, index) => (
+              <button
+                key={image.id}
+                type="button"
+                onClick={() => openLightbox(image)}
+                data-aos="fade-up"
+                data-aos-duration="600"
+                data-aos-delay={Math.min(index * 60, 240)}
+                className="group relative overflow-hidden rounded-[1.5rem] border border-white/10 bg-gray-900/50 text-left shadow-lg backdrop-blur transition-all duration-300 hover:-translate-y-2 hover:scale-[1.02] hover:border-red-500/40 hover:shadow-red-500/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-red-500"
+                aria-label={`Open ${image.alt}`}
+              >
+                <div className="relative aspect-[16/9] overflow-hidden bg-gray-800">
+                  <img
+                    src={image.src}
+                    alt={image.alt}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+                  />
+                  <div className="pointer-events-none absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/35" />
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 transition-opacity duration-300 group-hover:opacity-80" />
+                </div>
+              </button>
+            ))}
+          </div>
+       </section>
+
+
 
         {/* Our SoftNova Family */}
         <section
